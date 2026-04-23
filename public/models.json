@@ -1,0 +1,50 @@
+[
+  
+  {
+    "id": 2,
+    "title": "Midjourney",
+    "description": "AI-powered image generation tool\nCreates high-quality artistic visuals",
+    "price": 10,
+    "image": " https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg "
+  },
+  {
+    "id": 3,
+    "title": "Canva AI",
+    "description": "Design platform with AI features\nCreate graphics, presentations, and videos",
+    "price": 0,
+    "image": " https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg ",
+    "status": "popular"
+  },
+  {
+    "id": 4,
+    "title": "Notion AI",
+    "description": "AI-powered workspace assistant\nHelps with notes, docs, and productivity",
+    "price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png",
+    "status": "mostwanted"
+  },
+  {
+    "id": 5,
+    "title": "Grammarly",
+    "description": "AI writing and grammar assistant\nImproves clarity, tone, and correctness",
+    "price": 0,
+    "image": " https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg ",
+    "status": "favourite"
+  },{
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "Advanced AI chatbot for conversations\nHelps with coding, writing, and learning",
+    "price": 20,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg",
+    "status": "popular"
+  },
+  {
+    "id": 6,
+    "title": "Jasper AI",
+    "description": "AI content generation platform\nCreates marketing copy and blog posts",
+    "price": 39,
+    "image": " https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg ",
+    "status": "mostwanted"
+  }
+   
+]
